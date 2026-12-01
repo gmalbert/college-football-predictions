@@ -1,10 +1,10 @@
 {
   "model_name": "game_total",
   "version": "2.3.0",
-  "created_at": "2026-11-25T19:23:41.726177+00:00",
-  "git_sha": "06f247740ee784f58dfc5a3b157c43e84e9b1f29",
+  "created_at": "2026-12-01T06:21:13.115853+00:00",
+  "git_sha": "c0350cb5edd5df6f56ce021d8c6a28c2ab36be72",
   "training_start": "2021-08-28T17:20:00+00:00",
-  "training_end": "2026-11-25T00:00:00+00:00",
+  "training_end": "2026-11-29T04:00:00+00:00",
   "feature_names": [
     "home_points_for_l5",
     "away_points_for_l5",
@@ -37,23 +37,23 @@
     "market_spread_book_count"
   ],
   "feature_schema_hash": "3f280bab0a261089bda5cc05dcfa4ed1af1eaea8b36d40fc93233ed5c8eda89d",
-  "data_fingerprint": "c15ee9b07ad11fb22d85ecbc1fd87dda9842e3bae62ec883025ae3d3dffa8516",
+  "data_fingerprint": "ac6bc9d9d2b16bcb6cddad283ffc23fd3ff1d64aaf9ae5d0fca6c7a6513e41b6",
   "parameters": {
     "validation": "expanding-season-walk-forward",
     "min_train_seasons": 2,
     "imputation": "median_with_indicator"
   },
   "metrics": {
-    "n": 15010,
-    "rmse": 16.682388496139474,
-    "mae": 13.245683094480523,
-    "bias": -0.21381272170811372,
-    "residual_std": 16.68157394724048,
-    "baseline_n": 5753,
-    "baseline_rmse": 15.82934387454819,
-    "baseline_mae": 12.634060490179037,
-    "model_rmse_on_baseline_subset": 15.798768621931154,
-    "model_mae_on_baseline_subset": 12.622120918431934,
+    "n": 15110,
+    "rmse": 16.667442704494206,
+    "mae": 13.235790289385239,
+    "bias": -0.22444035392038555,
+    "residual_std": 16.666483016361756,
+    "baseline_n": 5828,
+    "baseline_rmse": 15.814027494509972,
+    "baseline_mae": 12.622469114619081,
+    "model_rmse_on_baseline_subset": 15.783169686755096,
+    "model_mae_on_baseline_subset": 12.610028606663008,
     "folds": [
       {
         "fold": 0,
@@ -64,8 +64,8 @@
         "test_season": 2023,
         "n": 3730,
         "rmse": 16.739837343274953,
-        "mae": 13.292493026146275,
-        "bias": -0.30638952198804825,
+        "mae": 13.292493026146273,
+        "bias": -0.3063895219880583,
         "residual_std": 16.73927720349435,
         "baseline_n": 1411,
         "baseline_rmse": 15.779587869715042,
@@ -83,9 +83,9 @@
         "test_season": 2024,
         "n": 3799,
         "rmse": 16.761496583100282,
-        "mae": 13.25115441049563,
-        "bias": -0.13838718247395598,
-        "residual_std": 16.763131694484173,
+        "mae": 13.251154410495634,
+        "bias": -0.1383871824739581,
+        "residual_std": 16.763131694484176,
         "baseline_n": 1553,
         "baseline_rmse": 16.360532248492408,
         "baseline_mae": 12.92369607211848,
@@ -103,9 +103,9 @@
         "test_season": 2025,
         "n": 3829,
         "rmse": 16.52466754393891,
-        "mae": 13.108474521569507,
-        "bias": -0.4150851230766778,
-        "residual_std": 16.521611007067268,
+        "mae": 13.108474521569503,
+        "bias": -0.4150851230766747,
+        "residual_std": 16.521611007067264,
         "baseline_n": 1594,
         "baseline_rmse": 15.34149001472869,
         "baseline_mae": 12.337045169385194,
@@ -122,19 +122,19 @@
           2025
         ],
         "test_season": 2026,
-        "n": 3652,
-        "rmse": 16.705691327247706,
-        "mae": 13.336040446896089,
-        "bias": 0.013307175973656063,
-        "residual_std": 16.70797369393272,
-        "baseline_n": 1195,
-        "baseline_rmse": 15.826811767102592,
-        "baseline_mae": 12.673221757322176,
-        "model_rmse_on_baseline_subset": 15.820126701823856,
-        "model_mae_on_baseline_subset": 12.685481376590896
+        "n": 3752,
+        "rmse": 16.64488141405692,
+        "mae": 13.293792040651063,
+        "bias": -0.03554557255927823,
+        "residual_std": 16.647062032718065,
+        "baseline_n": 1270,
+        "baseline_rmse": 15.756541573651393,
+        "baseline_mae": 12.61771653543307,
+        "model_rmse_on_baseline_subset": 15.747247167491809,
+        "model_mae_on_baseline_subset": 12.626248284188375
       }
     ],
-    "n_samples": 15010,
+    "n_samples": 15110,
     "strategy": "nested_oos_shrunk_market_residual_ridge",
     "residual_folds": [
       {
@@ -142,7 +142,7 @@
         "test_season": 2023,
         "train_n": 2346,
         "test_n": 1411,
-        "shrinkage": 0.19575051806991303,
+        "shrinkage": 0.19575051806991683,
         "shrinkage_oos_n": 1459
       },
       {
@@ -150,7 +150,7 @@
         "test_season": 2024,
         "train_n": 3757,
         "test_n": 1553,
-        "shrinkage": 0.27485816721758854,
+        "shrinkage": 0.27485816721759243,
         "shrinkage_oos_n": 2870
       },
       {
@@ -158,20 +158,20 @@
         "test_season": 2025,
         "train_n": 5310,
         "test_n": 1594,
-        "shrinkage": 0.33266209900954713,
+        "shrinkage": 0.33266209900955135,
         "shrinkage_oos_n": 4423
       },
       {
         "fold": 3,
         "test_season": 2026,
         "train_n": 6904,
-        "test_n": 1195,
-        "shrinkage": 0.3647890266059074,
+        "test_n": 1270,
+        "shrinkage": 0.3647890266059116,
         "shrinkage_oos_n": 6017
       }
     ],
-    "final_residual_shrinkage": 0.3279475665274572,
-    "final_residual_shrinkage_oos_n": 7212
+    "final_residual_shrinkage": 0.3295571940790646,
+    "final_residual_shrinkage_oos_n": 7287
   },
   "prediction_contract": "home_score + away_score in points",
   "status": "challenger"

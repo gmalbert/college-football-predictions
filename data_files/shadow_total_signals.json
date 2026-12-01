@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T05:27:02.829505+00:00",
+    "generated_at": "2026-12-01T06:21:14.679701+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No totals research side met the retrospective selection criteria"
+    "note": "No priced games are within the closing-time window"
   },
   "signals": []
 }
