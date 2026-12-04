@@ -1,10 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T07:29:24.680776+00:00",
+    "generated_at": "2026-12-04T12:50:20.167250+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "415f7130651f46ac8c0369d593124489",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401869535,
+      "game": "Jacksonville State @ Liberty",
+      "kickoff": "2026-12-04T23:00:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 51.0,
+      "prediction_time": "2026-12-04T12:50:18.765114+00:00",
+      "sportsbook": "BetMGM",
+      "taken_line": 51.0,
+      "taken_odds": -110.0,
+      "source_snapshot_at": "2026-12-04T12:49:59.801270+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "578d7c4a8f0e42f39c3678ad7f01807f",
+      "over_probability": 0.618734,
+      "selected_probability": 0.618734,
+      "model_probability": 0.618734,
+      "market_probability": 0.5044523597506678,
+      "expected_value": 0.1812187713137442,
+      "probability_edge": 0.118734,
+      "opening_total": 52.5,
+      "line_move": -1.5,
+      "book_count": 3,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
