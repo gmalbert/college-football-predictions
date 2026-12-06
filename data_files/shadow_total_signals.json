@@ -1,41 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T22:09:05.205698+00:00",
+    "generated_at": "2026-12-06T01:23:04.296022+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
     "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "d575e9f369144ccb9f183be057d1e39f",
+    "release_id": "b54ec79e107143818ff48b22041b3c17",
     "model_version": "2.3.0",
     "strategy_version": "total-over-v2.3-priced",
     "strategy_release_status": "hold"
   },
-  "signals": [
-    {
-      "game_id": 401869534,
-      "game": "Indiana @ UCLA",
-      "kickoff": "2026-12-06T01:00:00+00:00",
-      "side": "over",
-      "market": "total",
-      "strategy_version": "total-over-v2.3-priced",
-      "market_total": 40.5,
-      "prediction_time": "2026-12-05T22:09:03.465260+00:00",
-      "sportsbook": "DraftKings",
-      "taken_line": 40.5,
-      "taken_odds": -110.0,
-      "source_snapshot_at": "2026-12-05T22:08:40.156259+00:00",
-      "odds_source": "therundown",
-      "ingestion_run_id": "b9c35e458522450fb5c66892ef4c9a04",
-      "over_probability": 0.63968,
-      "selected_probability": 0.63968,
-      "model_probability": 0.63968,
-      "market_probability": 0.5043320048518454,
-      "expected_value": 0.22120670935735143,
-      "probability_edge": 0.13968,
-      "opening_total": 38.5,
-      "line_move": 2.0,
-      "book_count": 3,
-      "status": "shadow_not_a_bet"
-    }
-  ]
+  "signals": []
 }
