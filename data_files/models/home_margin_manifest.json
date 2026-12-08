@@ -1,10 +1,10 @@
 {
   "model_name": "home_margin",
   "version": "2.3.0",
-  "created_at": "2026-12-01T06:21:13.102880+00:00",
-  "git_sha": "c0350cb5edd5df6f56ce021d8c6a28c2ab36be72",
+  "created_at": "2026-12-08T17:43:13.294259+00:00",
+  "git_sha": "3eed64dcf2b95755ef50d68833826d064034e06d",
   "training_start": "2021-08-28T17:20:00+00:00",
-  "training_end": "2026-11-29T04:00:00+00:00",
+  "training_end": "2026-12-06T03:00:00+00:00",
   "feature_names": [
     "market_home_prob",
     "elo_diff",
@@ -32,23 +32,23 @@
     "market_spread"
   ],
   "feature_schema_hash": "ddadf381fdb955669f8158a402a4d1c50914dbc74233eda0c5adc5901c3d3604",
-  "data_fingerprint": "71f7733e8fe7ddaa599da3d51b0a54ec18aa8e56a942a00e01d4a148c8bb0d40",
+  "data_fingerprint": "da21d89b11d0a2cb07e2e561cc161fa1f54b2771c4f7748b95b0d81daeb26da5",
   "parameters": {
     "validation": "expanding-season-walk-forward",
     "min_train_seasons": 2,
     "imputation": "native_missing"
   },
   "metrics": {
-    "n": 15110,
-    "rmse": 17.937063097684153,
-    "mae": 13.956873971012211,
-    "bias": -0.15948049074203596,
-    "residual_std": 17.936947659388824,
-    "baseline_n": 5921,
-    "baseline_rmse": 15.226012195931128,
-    "baseline_mae": 11.959466306367167,
-    "model_rmse_on_baseline_subset": 15.225341307946977,
-    "model_mae_on_baseline_subset": 11.959363980596052,
+    "n": 15143,
+    "rmse": 17.94670757586949,
+    "mae": 13.961961698103819,
+    "bias": -0.17837915853315464,
+    "residual_std": 17.946413639247695,
+    "baseline_n": 5940,
+    "baseline_rmse": 15.232899074883585,
+    "baseline_mae": 11.961237373737374,
+    "model_rmse_on_baseline_subset": 15.232114701633483,
+    "model_mae_on_baseline_subset": 11.961132976102746,
     "folds": [
       {
         "fold": 0,
@@ -117,22 +117,22 @@
           2025
         ],
         "test_season": 2026,
-        "n": 3752,
-        "rmse": 18.985087121527823,
-        "mae": 14.655718318867475,
-        "bias": -0.5373822168009036,
-        "residual_std": 18.980009651275182,
-        "baseline_n": 1354,
-        "baseline_rmse": 15.318481671620768,
-        "baseline_mae": 11.958087149187593,
-        "model_rmse_on_baseline_subset": 15.315565395538808,
-        "model_mae_on_baseline_subset": 11.957639681764567
+        "n": 3785,
+        "rmse": 19.01264732832752,
+        "mae": 14.669980297168404,
+        "bias": -0.6096970832212384,
+        "residual_std": 19.005379722654126,
+        "baseline_n": 1373,
+        "baseline_rmse": 15.34680123297642,
+        "baseline_mae": 11.965768390386016,
+        "model_rmse_on_baseline_subset": 15.343432707301005,
+        "model_mae_on_baseline_subset": 11.96531673565208
       }
     ],
-    "n_samples": 15110,
+    "n_samples": 15143,
     "strategy": "nested_shrunk_market_residual_extra_trees",
-    "market_anchored_n": 5921,
-    "priced_residual_std": 15.215082903595198,
+    "market_anchored_n": 5940,
+    "priced_residual_std": 15.221007562954135,
     "residual_folds": [
       {
         "fold": 0,
@@ -162,24 +162,24 @@
         "fold": 3,
         "test_season": 2026,
         "train_n": 6913,
-        "test_n": 1354,
-        "shrinkage": 0.05924046595087449,
+        "test_n": 1373,
+        "shrinkage": 0.05924046595087457,
         "shrinkage_oos_n": 6026
       }
     ],
-    "final_residual_shrinkage": 0.10123128454661937,
-    "final_residual_shrinkage_oos_n": 7380,
+    "final_residual_shrinkage": 0.10864583942920254,
+    "final_residual_shrinkage_oos_n": 7399,
     "structural_metrics": {
-      "n": 15110,
-      "rmse": 18.036879208159483,
-      "mae": 14.077111454720471,
-      "bias": -0.14009633419944637,
-      "residual_std": 18.036931984730252,
-      "baseline_n": 5921,
-      "baseline_rmse": 15.226012195931128,
-      "baseline_mae": 11.959466306367167,
-      "model_rmse_on_baseline_subset": 15.523351707102062,
-      "model_mae_on_baseline_subset": 12.266202078692963
+      "n": 15143,
+      "rmse": 18.036971682512945,
+      "mae": 14.075568213156306,
+      "bias": -0.1602444060706691,
+      "residual_std": 18.036855406030405,
+      "baseline_n": 5940,
+      "baseline_rmse": 15.232899074883585,
+      "baseline_mae": 11.961237373737374,
+      "model_rmse_on_baseline_subset": 15.50153603495786,
+      "model_mae_on_baseline_subset": 12.250753086782845
     }
   },
   "prediction_contract": "home_score - away_score; positive means home by N",

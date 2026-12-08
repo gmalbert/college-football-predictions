@@ -1,10 +1,10 @@
 {
   "model_name": "win_probability",
   "version": "2.3.0",
-  "created_at": "2026-12-01T06:21:13.085598+00:00",
-  "git_sha": "c0350cb5edd5df6f56ce021d8c6a28c2ab36be72",
+  "created_at": "2026-12-08T17:43:13.279684+00:00",
+  "git_sha": "3eed64dcf2b95755ef50d68833826d064034e06d",
   "training_start": "2021-08-28T17:20:00+00:00",
-  "training_end": "2026-11-29T04:00:00+00:00",
+  "training_end": "2026-12-06T03:00:00+00:00",
   "feature_names": [
     "market_home_prob",
     "elo_diff",
@@ -31,22 +31,22 @@
     "sacks_diff_l5"
   ],
   "feature_schema_hash": "0d3f6ab5ba3effe8730dbac008b3f10ecb3c3b50b80930a2f032c2ea6928cca5",
-  "data_fingerprint": "31248038f1cb6dba8d34662774d3e63f888c0e79d766046dc3f62b3115ed9d52",
+  "data_fingerprint": "a31496518590b737fed1858fe577a662f877d4ff65662705b8495956c8df6488",
   "parameters": {
     "validation": "expanding-season-walk-forward",
     "min_train_seasons": 2,
     "imputation": "native_missing"
   },
   "metrics": {
-    "n": 15110,
-    "brier": 0.16387991526241893,
-    "log_loss": 0.49134434089106493,
-    "ece": 0.006665570545546409,
-    "accuracy": 0.7531436135009927,
-    "baseline_n": 3771,
-    "baseline_brier": 0.17515257800674972,
-    "model_brier_on_baseline_subset": 0.17512721650731766,
-    "brier_skill": 0.00014479660945143635,
+    "n": 15143,
+    "brier": 0.16390295739858812,
+    "log_loss": 0.4914066836818539,
+    "ece": 0.006766074509486669,
+    "accuracy": 0.7534834577032292,
+    "baseline_n": 3790,
+    "baseline_brier": 0.17523364350650164,
+    "model_brier_on_baseline_subset": 0.17520539853553996,
+    "brier_skill": 0.00016118463553282947,
     "folds": [
       {
         "fold": 0,
@@ -112,18 +112,18 @@
           2025
         ],
         "test_season": 2026,
-        "n": 3752,
-        "brier": 0.1687436993456283,
-        "log_loss": 0.5032666748049061,
-        "ece": 0.013053333353217525,
-        "accuracy": 0.7454690831556503,
-        "baseline_n": 1279,
-        "baseline_brier": 0.17815744752988533,
-        "model_brier_on_baseline_subset": 0.1781042408224067,
-        "brier_skill": 0.0002986499201483861
+        "n": 3785,
+        "brier": 0.16879348063843266,
+        "log_loss": 0.5034121490088058,
+        "ece": 0.01491617286648399,
+        "accuracy": 0.746895640686922,
+        "baseline_n": 1298,
+        "baseline_brier": 0.17835016380347565,
+        "model_brier_on_baseline_subset": 0.1782889453100614,
+        "brier_skill": 0.00034324887686509875
       }
     ],
-    "n_samples": 15110,
+    "n_samples": 15143,
     "strategy": "nested_shrunk_moneyline_calibration",
     "market_residual_folds": [
       {
@@ -147,21 +147,21 @@
         "test_season": 2025,
         "train_n": 3081,
         "test_n": 867,
-        "shrinkage": 0.09163129987855563,
+        "shrinkage": 0.09163129987855619,
         "shrinkage_oos_n": 2343
       },
       {
         "fold": 3,
         "test_season": 2026,
         "train_n": 3948,
-        "test_n": 1279,
-        "shrinkage": 0.31068859794933373,
+        "test_n": 1298,
+        "shrinkage": 0.3106885979493336,
         "shrinkage_oos_n": 3210
       }
     ],
-    "final_residual_shrinkage": 0.3825960152415147,
-    "final_residual_shrinkage_oos_n": 4489,
-    "market_anchored_n": 3771
+    "final_residual_shrinkage": 0.4022222248510102,
+    "final_residual_shrinkage_oos_n": 4508,
+    "market_anchored_n": 3790
   },
   "prediction_contract": "P(home win), calibrated probability in [0,1]",
   "status": "challenger"

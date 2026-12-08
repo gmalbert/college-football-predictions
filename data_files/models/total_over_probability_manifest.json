@@ -1,10 +1,10 @@
 {
   "model_name": "total_over_probability",
   "version": "2.3.0",
-  "created_at": "2026-12-01T06:21:13.128336+00:00",
-  "git_sha": "c0350cb5edd5df6f56ce021d8c6a28c2ab36be72",
+  "created_at": "2026-12-08T17:43:13.316087+00:00",
+  "git_sha": "3eed64dcf2b95755ef50d68833826d064034e06d",
   "training_start": "2021-08-28T17:20:00+00:00",
-  "training_end": "2026-11-29T04:00:00+00:00",
+  "training_end": "2026-12-06T03:00:00+00:00",
   "feature_names": [
     "home_points_for_l5",
     "away_points_for_l5",
@@ -37,22 +37,22 @@
     "market_spread_book_count"
   ],
   "feature_schema_hash": "3f280bab0a261089bda5cc05dcfa4ed1af1eaea8b36d40fc93233ed5c8eda89d",
-  "data_fingerprint": "d6cc3290ea6f7ed466debab549afacab6ed10a7998c6d1da3d3ab30de6f4a566",
+  "data_fingerprint": "a72494664bc47f1d0780524247046eef89110efa9d967aeaec05943dfef05b91",
   "parameters": {
     "validation": "expanding-season-walk-forward",
     "min_train_seasons": 2,
     "imputation": "median_with_indicator"
   },
   "metrics": {
-    "n": 5790,
-    "brier": 0.25010143058428136,
-    "log_loss": 0.6935617894738527,
-    "ece": 0.020110486588598174,
-    "accuracy": 0.5169257340241796,
-    "baseline_n": 5790,
+    "n": 5809,
+    "brier": 0.2501165983063174,
+    "log_loss": 0.6935913306413197,
+    "ece": 0.02056597538189856,
+    "accuracy": 0.5164400068858668,
+    "baseline_n": 5809,
     "baseline_brier": 0.25,
-    "model_brier_on_baseline_subset": 0.25010143058428136,
-    "brier_skill": -0.00040572233712543593,
+    "model_brier_on_baseline_subset": 0.2501165983063174,
+    "brier_skill": -0.00046639322526953464,
     "folds": [
       {
         "fold": 0,
@@ -64,7 +64,7 @@
         "n": 1399,
         "brier": 0.250479549771639,
         "log_loss": 0.6941444996155424,
-        "ece": 0.026731486063423064,
+        "ece": 0.0267314860634231,
         "accuracy": 0.5139385275196569,
         "baseline_n": 1399,
         "baseline_brier": 0.25,
@@ -80,14 +80,14 @@
         ],
         "test_season": 2024,
         "n": 1538,
-        "brier": 0.24891875715713277,
+        "brier": 0.2489187571571328,
         "log_loss": 0.6909387098141406,
-        "ece": 0.01105503510197555,
+        "ece": 0.011055035101975474,
         "accuracy": 0.5201560468140443,
         "baseline_n": 1538,
         "baseline_brier": 0.25,
-        "model_brier_on_baseline_subset": 0.24891875715713277,
-        "brier_skill": 0.004324971371468922
+        "model_brier_on_baseline_subset": 0.2489187571571328,
+        "brier_skill": 0.004324971371468811
       },
       {
         "fold": 2,
@@ -101,7 +101,7 @@
         "n": 1588,
         "brier": 0.2482139530002642,
         "log_loss": 0.6895599229704256,
-        "ece": 0.014796213221957236,
+        "ece": 0.014796213221957292,
         "accuracy": 0.5270780856423174,
         "baseline_n": 1588,
         "baseline_brier": 0.25,
@@ -118,26 +118,26 @@
           2025
         ],
         "test_season": 2026,
-        "n": 1265,
-        "brier": 0.25349058267223445,
-        "log_loss": 0.7011302076840152,
-        "ece": 0.053953212822317104,
-        "accuracy": 0.5035573122529644,
-        "baseline_n": 1265,
+        "n": 1284,
+        "brier": 0.25350905261587614,
+        "log_loss": 0.7011518624315405,
+        "ece": 0.05551312139072921,
+        "accuracy": 0.5015576323987538,
+        "baseline_n": 1284,
         "baseline_brier": 0.25,
-        "model_brier_on_baseline_subset": 0.25349058267223445,
-        "brier_skill": -0.013962330688937818
+        "model_brier_on_baseline_subset": 0.25350905261587614,
+        "brier_skill": -0.014036210463504561
       }
     ],
-    "n_samples": 5790,
+    "n_samples": 5809,
     "strategy": {
-      "n": 589,
-      "wins": 333,
+      "n": 590,
+      "wins": 334,
       "losses": 256,
-      "win_rate": 0.565365025466893,
-      "wilson_95_low": 0.5250362233961453,
-      "wilson_95_high": 0.6048467307298562,
-      "flat_stake_roi_at_minus_110": 0.07933323043679574,
+      "win_rate": 0.5661016949152542,
+      "wilson_95_low": 0.5258102641577855,
+      "wilson_95_high": 0.6055379245572625,
+      "flat_stake_roi_at_minus_110": 0.08073959938366716,
       "probability_edge_threshold": 0.075,
       "minimum_selected_probability": 0.575,
       "assumed_odds": -110.0,
@@ -189,13 +189,13 @@
           "flat_stake_roi_at_minus_110": 0.21657754010695182
         },
         "2026": {
-          "n": 266,
-          "wins": 148,
+          "n": 267,
+          "wins": 149,
           "losses": 118,
-          "win_rate": 0.556390977443609,
-          "wilson_95_low": 0.4963060661009485,
-          "wilson_95_high": 0.6148703266265106,
-          "flat_stake_roi_at_minus_110": 0.06220095693779899
+          "win_rate": 0.5580524344569289,
+          "wilson_95_low": 0.4980789531583064,
+          "wilson_95_high": 0.616379151354131,
+          "flat_stake_roi_at_minus_110": 0.06537282941777318
         }
       },
       "by_side": {
@@ -209,13 +209,13 @@
           "flat_stake_roi_at_minus_110": 0.06787048567870484
         },
         "under": {
-          "n": 151,
-          "wins": 88,
+          "n": 152,
+          "wins": 89,
           "losses": 63,
-          "win_rate": 0.5827814569536424,
-          "wilson_95_low": 0.5030331208238334,
-          "wilson_95_high": 0.6584223458864739,
-          "flat_stake_roi_at_minus_110": 0.11258278145695365
+          "win_rate": 0.5855263157894737,
+          "wilson_95_low": 0.5060450896743321,
+          "wilson_95_high": 0.660791130910042,
+          "flat_stake_roi_at_minus_110": 0.11782296650717701
         }
       },
       "by_season_and_side": {
@@ -330,13 +330,13 @@
             "flat_stake_roi_at_minus_110": 0.00678426051560378
           },
           "under": {
-            "n": 65,
-            "wins": 42,
+            "n": 66,
+            "wins": 43,
             "losses": 23,
-            "win_rate": 0.6461538461538462,
-            "wilson_95_low": 0.5247510601023302,
-            "wilson_95_high": 0.7512454153571425,
-            "flat_stake_roi_at_minus_110": 0.23356643356643353
+            "win_rate": 0.6515151515151515,
+            "wilson_95_low": 0.5311216021303434,
+            "wilson_95_high": 0.7552412593807046,
+            "flat_stake_roi_at_minus_110": 0.24380165289256192
           }
         }
       },

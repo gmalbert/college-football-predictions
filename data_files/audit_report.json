@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:21:28.977632+00:00",
+  "generated_at": "2026-12-08T17:43:25.011613+00:00",
   "summary": {
     "pass": 12,
     "warn": 4,
@@ -10,24 +10,24 @@
       "name": "games_contract",
       "status": "pass",
       "message": "Contract passed",
-      "value": 21310
+      "value": 21361
     },
     {
       "name": "feature_matrix_contract",
       "status": "pass",
       "message": "Contract passed",
-      "value": 21310
+      "value": 21361
     },
     {
       "name": "team_game_stats_contract",
       "status": "pass",
       "message": "Contract passed",
-      "value": 17962
+      "value": 18000
     },
     {
       "name": "feature_game_coverage",
       "status": "pass",
-      "message": "Feature artifact covers 21,310 of 21,310 unique games",
+      "message": "Feature artifact covers 21,361 of 21,361 unique games",
       "value": 1.0
     },
     {
@@ -46,7 +46,7 @@
       "name": "release_metadata",
       "status": "pass",
       "message": "Release metadata is present",
-      "value": "f271fbf7ec384a5eb91f6d819daa2e3d"
+      "value": "3c6b636ca62c439ab04736b79a75f484"
     },
     {
       "name": "empty_raw_cache",
@@ -57,8 +57,8 @@
     {
       "name": "market_snapshot_history",
       "status": "pass",
-      "message": "Timestamped market history contains 856,817 quotes; movement and CLV require forward collection",
-      "value": 856817
+      "message": "Timestamped market history contains 869,087 quotes; movement and CLV require forward collection",
+      "value": 869087
     },
     {
       "name": "context_feature_observations",
@@ -81,8 +81,8 @@
     {
       "name": "oos_prediction_artifact",
       "status": "pass",
-      "message": "OOS artifact has 21,310 rows and 0 duplicate games",
-      "value": 21310
+      "message": "OOS artifact has 21,361 rows and 0 duplicate games",
+      "value": 21361
     },
     {
       "name": "model_manifests",
@@ -94,13 +94,13 @@
       "name": "best_bets_freshness",
       "status": "pass",
       "message": "Best-bets export age is 0.0 hours",
-      "value": 0.0003640675
+      "value": 0.0003339272222222222
     },
     {
       "name": "shadow_total_freshness",
       "status": "pass",
       "message": "Shadow-total export age is 0.0 hours",
-      "value": 0.0039716375
+      "value": 0.002853235555555556
     }
   ],
   "release_status": "hold",
