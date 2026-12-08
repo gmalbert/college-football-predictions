@@ -13,16 +13,15 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: ncaaf-artifact-writer
-  cancel-in-progress: false
-
 jobs:
   closing-quotes:
     if: >-
       (github.event_name == 'schedule' && vars.NCAAF_CLOSING_CAPTURE_ENABLED == 'true') ||
       (github.event_name == 'workflow_dispatch' &&
         (!inputs.capture || github.ref_name == github.event.repository.default_branch))
+    concurrency:
+      group: ${{ (github.event_name == 'schedule' || inputs.capture) && 'ncaaf-artifact-writer' || format('closing-quote-preview-{0}', github.run_id) }}
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
