@@ -1,0 +1,64 @@
+name: Closing Quote Capture
+
+on:
+  schedule:
+    - cron: '13,28,43,58 0-2,15-23 * 1,8-12 *'
+  workflow_dispatch:
+    inputs:
+      capture:
+        description: Fetch and archive provider quotes on the default branch
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ncaaf-artifact-writer
+  cancel-in-progress: false
+
+jobs:
+  closing-quotes:
+    if: >-
+      (github.event_name == 'schedule' && vars.NCAAF_CLOSING_CAPTURE_ENABLED == 'true') ||
+      (github.event_name == 'workflow_dispatch' &&
+        (!inputs.capture || github.ref_name == github.event.repository.default_branch))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Preview closing quote capture plan
+        if: github.event_name == 'workflow_dispatch' && !inputs.capture
+        run: python scripts/capture_closing_quotes.py
+      - name: Capture closing quotes
+        id: capture
+        if: github.event_name == 'schedule' || inputs.capture
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          THERUNDOWN_API_KEY: ${{ secrets.THERUNDOWN_API_KEY }}
+          ODDS_API_IO_KEY: ${{ secrets.ODDS_API_IO_KEY }}
+          ODDS_API_IO_BOOKMAKERS: ${{ secrets.ODDS_API_IO_BOOKMAKERS }}
+        run: python scripts/capture_closing_quotes.py --execute
+      - name: Archive captured quotes
+        if: ${{ !cancelled() && (steps.capture.outcome == 'success' || steps.capture.outcome == 'failure') }}
+        shell: bash
+        run: |
+          snapshots=data_files/processed/line_snapshots.parquet
+          if git diff --quiet -- "$snapshots"; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- data_files/raw/snapshots/ "$snapshots"
+          git commit -m "data: archive closing quotes $(date -u '+%Y-%m-%dT%H:%MZ')" \
+            -m "## Evidence captured
+          Archive new provider responses and their normalized pregame quotes for prospective closing-line settlement."
+          git push origin HEAD
