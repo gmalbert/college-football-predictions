@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:33:25.772755+00:00",
-  "source_revision": "3ae1e874a0101b8cf42b347b0579ffca13f0e887",
+  "generated_at": "2026-12-12T04:52:31.771844+00:00",
+  "source_revision": "4bf19e81de4e087e5443e445c8117d9cda4b581c",
   "pages": {
     "meta": {
       "url": "/data/snapshots/meta.json",
@@ -10,18 +10,18 @@
     },
     "home": {
       "url": "/data/snapshots/home.json",
-      "bytes": 1538,
-      "sha256": "ed95e84518b8a6f22f55a580742ff3d6f2368e7b639c7c0a6f613b1b2071e032"
+      "bytes": 1488,
+      "sha256": "ad9e24844a0593d4c1b74cbe6e57c8300cae1f39e4310889c26f98bfa3621fa0"
     },
     "weekly-predictions": {
       "url": "/data/snapshots/weekly-predictions.json",
-      "bytes": 265614,
-      "sha256": "ca3860b37c0f22426af7edbe1aa2978db0e36c69b848671170a2feed690a2809"
+      "bytes": 49501,
+      "sha256": "028d2ff7395546c91e600c7c93d9d1ab8049df49bd866006243b9644368e4932"
     },
     "value-bets": {
       "url": "/data/snapshots/value-bets.json",
-      "bytes": 1002,
-      "sha256": "361fa68142f7401d655abb136ef0e75dc1bd4b6c5ce444755b70e565194dc025"
+      "bytes": 2089,
+      "sha256": "45fe52c1e357f5fb3a089ca94d50e859e28f9cf6fd40b9a71ac6c05c3b179fb8"
     },
     "team-explorer": {
       "url": "/data/snapshots/team-explorer.json",
@@ -46,7 +46,7 @@
     "data-quality": {
       "url": "/data/snapshots/data-quality.json",
       "bytes": 2916,
-      "sha256": "bd4dfbd8e0d18806defb0a9a029b85470f6fa7da632ad3166c4a00e7daa0037e"
+      "sha256": "3c8e691e4b89de3c5fad728b18d3f764cc32da77906a15a2074fa2e22a006d45"
     },
     "total-market-signals": {
       "url": "/data/snapshots/total-market-signals.json",
@@ -64,7 +64,7 @@
       2021
     ],
     "default_season": 2026,
-    "default_week": 14,
+    "default_week": 15,
     "weeks_by_season": {
       "2026": [
         1,
@@ -9527,7 +9527,7 @@
       2021
     ],
     "default_season": 2026,
-    "default_week": 14,
+    "default_week": 15,
     "weeks_by_season": {
       "2026": [
         1,
@@ -9635,7 +9635,7 @@
       ]
     },
     "default_week_by_season": {
-      "2026": 14,
+      "2026": 15,
       "2025": 16,
       "2024": 16,
       "2023": 15,
