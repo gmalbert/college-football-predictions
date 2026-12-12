@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T07:23:21.972754+00:00",
+    "generated_at": "2026-12-12T13:35:05.772191+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
     "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "03d0b4ed96e442c58b8cb7026c8005c2",
+    "release_id": "304dd9e7b19f4bbb82a13108328167e7",
     "model_version": "2.3.0",
     "strategy_version": "total-over-v2.3-priced",
     "strategy_release_status": "hold"
