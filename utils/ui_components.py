@@ -386,6 +386,23 @@ def apply_theme(name: str | None = None, table_style: str | None = None) -> None
         "border: none !important;"
         "}"
 
+        # Keep Streamlit's wide desktop layout readable on phones. Streamlit
+        # sidebar uses its native menu toggle and auto-collapses at narrow widths.
+        "@media (max-width: 640px) {"
+        "[data-testid=\"stMainBlockContainer\"], .block-container {"
+        "width: 100% !important; max-width: 100% !important;"
+        "padding-left: 1rem !important; padding-right: 1rem !important;"
+        "}"
+        "[data-testid=\"stHorizontalBlock\"] {"
+        "flex-wrap: wrap !important; gap: 1rem !important;"
+        "}"
+        "[data-testid=\"stHorizontalBlock\"] > [data-testid=\"column\"] {"
+        "width: 100% !important; flex: 1 1 100% !important; min-width: 0 !important;"
+        "}"
+        "h1 {font-size: clamp(1.8rem, 8vw, 2.4rem) !important; overflow-wrap: anywhere;}"
+        "[data-testid=\"stMetricValue\"] {font-size: 1.8rem !important;}"
+        "}"
+
         "</style>"
     )
     st.markdown(css, unsafe_allow_html=True)
