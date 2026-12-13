@@ -37,6 +37,10 @@ jobs:
       - name: Export static Win Probability snapshots
         run: python scripts/export_static_site.py --scope win-probability
 
+      # Gate: never push a snapshot bundle that would break the Pages build.
+      - name: Verify static snapshot catalog
+        run: python scripts/verify_static_site.py
+
       - name: Commit generated snapshots
         run: |
           git config user.name "github-actions[bot]"
