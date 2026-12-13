@@ -57,7 +57,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f -- data_files/raw/snapshots/ "$snapshots"
-          git commit -m "data: archive closing quotes $(date -u '+%Y-%m-%dT%H:%MZ')" \
+          # [CI Skip]: this commit archives raw evidence only — it does not touch
+          # frontend/public/data, so Cloudflare Pages skips the (identical) rebuild
+          # and GitHub Actions skips the pipeline re-run.
+          git commit -m "data: archive closing quotes $(date -u '+%Y-%m-%dT%H:%MZ') [CI Skip]" \
             -m "## Evidence captured
           Archive new provider responses and their normalized pregame quotes for prospective closing-line settlement."
           git push origin HEAD

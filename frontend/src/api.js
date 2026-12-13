@@ -10,6 +10,10 @@ import { staticApiGet } from "./staticApi";
 const API_BASE = import.meta.env.VITE_API_BASE || "/api";
 const STATIC_DATA_ONLY = import.meta.env.VITE_STATIC_DATA_ONLY === "true";
 
+export function isStaticDataOnly() {
+  return STATIC_DATA_ONLY;
+}
+
 export function browserTimezone() {
   // ``?tz=`` lets the parity harness pin the timezone so the React build can be
   // compared against a headless Streamlit run (which reports UTC).

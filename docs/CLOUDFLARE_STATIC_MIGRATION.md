@@ -29,3 +29,27 @@ FastAPI application remain available for local development during the
 migration. Keep the Render service until the Cloudflare site has been checked
 across the dashboard routes and interactive selectors.
 
+## Pipeline guards
+
+- Both data workflows run `scripts/verify_static_site.py` between the export
+  and the commit step. It fails the job when any manifest URL does not
+  resolve on disk, a page snapshot's bytes/SHA-256 drift from the manifest
+  (normalized for the exporter's trailing newline and Windows CRLF
+  checkouts), or the static logo is missing — so a broken catalog cannot
+  reach the Pages build.
+- Commits that change `frontend/public/data/` (weekly and market pipelines)
+  intentionally trigger the Git-connected Pages build — the data **is** the
+  site's payload. The closing-quote archive commits touch only
+  `data_files/raw/` evidence, so they carry `[CI Skip]` and Cloudflare
+  skips the identical-bundle rebuild.
+- `frontend/public/_redirects` provides the SPA fallback so bookmarked
+  routes such as `/Value_Bets` resolve on direct visits (the app uses
+  BrowserRouter), and `frontend/public/_headers` caches hashed `/assets/*`
+  immutably while keeping the manifest revalidating on every visit.
+- The static-mode sidebar renders a "Data snapshot · <UTC time>" stamp from
+  the manifest's `generated_at`, so a stalled pipeline is visible on every
+  page.
+- `.nvmrc` and the `engines` field pin Node 22 (matching the pipeline's
+  container), and `npm run build:static` produces the static bundle locally
+  via Vite's `--mode static`.
+

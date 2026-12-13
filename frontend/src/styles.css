@@ -151,6 +151,16 @@ a:visited {
   padding-top: 1.5rem;
 }
 
+/* Static-mode freshness stamp under the sidebar metrics. */
+.sidebar-snapshot {
+  margin-top: 0.75rem;
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  color: var(--secondary-text);
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  padding-top: 0.5rem;
+}
+
 .sidebar-nav {
   margin: 0;
   /* stSidebarNavSeparator: the 17px strip Streamlit leaves between the nav and

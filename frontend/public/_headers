@@ -1,0 +1,15 @@
+# Cloudflare Pages headers for the Tailgate Edge static build.
+# Vite copies this file from public/ into dist/ at build time.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Hashed build assets never change for a given URL.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The manifest names every other snapshot; clients revalidate it on each visit
+# so data commits propagate quickly while the heavier payloads stay cacheable.
+/data/snapshots/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate

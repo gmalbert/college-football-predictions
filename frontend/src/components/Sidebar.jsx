@@ -8,11 +8,45 @@
  *
  * ``showLogo`` mirrors ``render_sidebar(show_logo=...)`` — the home page passes
  * False, every other page leaves it at the default.
+ *
+ * In static mode a one-line "Data snapshot" stamp under the metrics surfaces
+ * the manifest generation time, mirroring the snapshot timestamps the other
+ * static sites show for their cached odds/markets.
  */
+import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
+import { isStaticDataOnly } from "../api";
+import { staticSnapshotGeneratedAt } from "../staticApi";
 import { Divider, Metric } from "./ui";
 
+function formatSnapshotStamp(iso) {
+  try {
+    const formatted = new Intl.DateTimeFormat("en-US", {
+      timeZone: "UTC",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    }).format(new Date(iso));
+    return `${formatted} UTC`;
+  } catch {
+    return null;
+  }
+}
+
 export function Sidebar({ meta, extra, showLogo = true }) {
+  const [snapshotStamp, setSnapshotStamp] = useState(null);
+
+  useEffect(() => {
+    if (!isStaticDataOnly()) return undefined;
+    let cancelled = false;
+    staticSnapshotGeneratedAt().then((iso) => {
+      if (!cancelled && iso) setSnapshotStamp(formatSnapshotStamp(iso));
+    });
+    return () => { cancelled = true; };
+  }, []);
+
   if (!meta) {
     return <aside className="sidebar" data-testid="stSidebar" />;
   }
@@ -55,6 +89,15 @@ export function Sidebar({ meta, extra, showLogo = true }) {
         {(sidebar?.metrics || []).map((metric) => (
           <Metric key={metric.label} {...metric} />
         ))}
+
+        {snapshotStamp ? (
+          <div
+            className="sidebar-snapshot"
+            title="Time the GitHub Actions pipeline generated this static data"
+          >
+            Data snapshot · {snapshotStamp}
+          </div>
+        ) : null}
 
         {extra}
       </div>

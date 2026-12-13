@@ -311,6 +311,16 @@ function applyValueBetSelection(source, params, timezone, catalog) {
   };
 }
 
+export async function staticSnapshotGeneratedAt(signal) {
+  /** Manifest generation time for the sidebar freshness line (static mode). */
+  try {
+    const manifest = await getManifest(signal);
+    return manifest.generated_at || null;
+  } catch {
+    return null;
+  }
+}
+
 export async function staticApiGet(path, params = {}, signal) {
   if (path === "/weekly-predictions") {
     const manifest = await getManifest(signal);
