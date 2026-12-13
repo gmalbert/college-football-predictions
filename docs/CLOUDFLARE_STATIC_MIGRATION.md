@@ -46,6 +46,15 @@ across the dashboard routes and interactive selectors.
   routes such as `/Value_Bets` resolve on direct visits (the app uses
   BrowserRouter), and `frontend/public/_headers` caches hashed `/assets/*`
   immutably while keeping the manifest revalidating on every visit.
+- Win Probability serves three tiers: **captured CFBD charts**
+  (`win-probability/cfbd/<season>/<game_id>.json`) are the authoritative
+  provider curves, captured once and committed — serving them costs no
+  quota, the full-scope cleanup never prunes them, and the catalog prefers
+  them whenever present. In-house research charts (regenerated from cached
+  play-by-play when it exists locally — the pipeline runners do not carry
+  the plays cache) fill in where no capture exists, and every other game
+  renders the explicit unavailable state. Extending the captured archive is
+  additive: drop more captured files into the same layout.
 - The static-mode sidebar renders a "Data snapshot · <UTC time>" stamp from
   the manifest's `generated_at`, so a stalled pipeline is visible on every
   page.

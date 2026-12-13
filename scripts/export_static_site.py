@@ -81,6 +81,11 @@ def main() -> int:
             generated = OUTPUT_DIR / folder
             if generated.is_dir():
                 for stale in generated.rglob("*.json"):
+                    # Captured CFBD charts are immutable one-time provider data
+                    # (each file cost quota to fetch once). They are never
+                    # regenerated, so full-scope cleanup must never prune them.
+                    if "win-probability" in stale.parts and "cfbd" in stale.parts:
+                        continue
                     stale.unlink()
 
     entries: dict[str, dict] = dict(prior_manifest.get("pages", {}))
@@ -598,6 +603,37 @@ def _export_local_win_probability_snapshots(
     return snapshots
 
 
+def _captured_cfbd_charts() -> dict[tuple[int, int], str]:
+    """Map (season, game_id) to the URL of a previously captured CFBD chart.
+
+    The files under ``win-probability/cfbd/{season}/{game_id}.json`` hold the
+    authoritative CFBD win-probability model curves, captured once from the
+    provider and committed to the repository. Serving them costs no provider
+    quota, the full-scope cleanup never prunes them, and more captures can be
+    added at any time by dropping files into the same layout.
+    """
+    base = OUTPUT_DIR / "win-probability" / "cfbd"
+    if not base.is_dir():
+        return {}
+    captured: dict[tuple[int, int], str] = {}
+    for season_dir in sorted(base.iterdir()):
+        if not season_dir.is_dir():
+            continue
+        try:
+            season = int(season_dir.name)
+        except ValueError:
+            continue
+        for chart in sorted(season_dir.glob("*.json")):
+            try:
+                game_id = int(chart.stem)
+            except ValueError:
+                continue
+            captured[(season, game_id)] = (
+                f"/data/snapshots/win-probability/cfbd/{season}/{game_id}.json"
+            )
+    return captured
+
+
 def _export_win_probability_catalog() -> dict:
     """Export schedules plus game-held-out charts from cached local play data."""
     import pandas as pd
@@ -615,6 +651,11 @@ def _export_win_probability_catalog() -> dict:
         win_probability.SEASON_OPTIONS,
         frame,
     )
+    captured_charts = _captured_cfbd_charts()
+    if captured_charts:
+        print(
+            f"win probability: serving {len(captured_charts)} captured CFBD charts"
+        )
     unavailable_url = _write_snapshot(
         "win-probability/unavailable.json",
         {
@@ -671,7 +712,14 @@ def _export_win_probability_catalog() -> dict:
                     game_options[f"{row.away_team} @ {row.home_team}"] = game_id
 
                 snapshots = {
-                    str(game_id): chart_snapshots.get((int(season), game_id), unavailable_url)
+                    str(game_id): (
+                        # Captured CFBD curves are the authoritative model
+                        # output; in-house curves stand in where no capture
+                        # exists; the honest unavailable state covers the rest.
+                        captured_charts.get((int(season), game_id))
+                        or chart_snapshots.get((int(season), game_id))
+                        or unavailable_url
+                    )
                     for game_id in game_options.values()
                 }
                 if game_options:
