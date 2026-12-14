@@ -1,9 +1,9 @@
 {
-  "release_id": "4d6a2443f896404588dd53f7b3d8f83c",
-  "generated_at": "2026-12-13T11:32:16.362105+00:00",
+  "release_id": "fc1582d3f8694359b3cfe4d5be604798",
+  "generated_at": "2026-12-14T05:26:32.783696+00:00",
   "model_version": "2.3.0",
-  "workflow_run_id": "49104090944",
-  "artifact_fingerprint": "0f390dd99475fd5861f35c692ca19d5bf0ce06d9cc6b71b949b726cba947f079",
+  "workflow_run_id": "49219147463",
+  "artifact_fingerprint": "610d784fe599918b9ffdff4050d727a0c3a6b3228abde2faaf2cd67f7f5566d2",
   "artifacts": [
     "processed/games.parquet",
     "processed/lines.parquet",
