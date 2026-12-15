@@ -1,10 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T05:25:57.788174+00:00",
+    "generated_at": "2026-12-15T11:49:56.442847+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "fc1582d3f8694359b3cfe4d5be604798",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
   "signals": []
 }
