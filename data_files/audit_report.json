@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:43:25.011613+00:00",
+  "generated_at": "2026-12-16T01:54:09.080751+00:00",
   "summary": {
     "pass": 12,
     "warn": 4,
@@ -46,7 +46,7 @@
       "name": "release_metadata",
       "status": "pass",
       "message": "Release metadata is present",
-      "value": "3c6b636ca62c439ab04736b79a75f484"
+      "value": "029ae8be86fb40e7b92a7b3add326090"
     },
     {
       "name": "empty_raw_cache",
@@ -57,8 +57,8 @@
     {
       "name": "market_snapshot_history",
       "status": "pass",
-      "message": "Timestamped market history contains 869,087 quotes; movement and CLV require forward collection",
-      "value": 869087
+      "message": "Timestamped market history contains 905,483 quotes; movement and CLV require forward collection",
+      "value": 905483
     },
     {
       "name": "context_feature_observations",
@@ -94,13 +94,13 @@
       "name": "best_bets_freshness",
       "status": "pass",
       "message": "Best-bets export age is 0.0 hours",
-      "value": 0.0003339272222222222
+      "value": 0.00041992277777777777
     },
     {
       "name": "shadow_total_freshness",
       "status": "pass",
       "message": "Shadow-total export age is 0.0 hours",
-      "value": 0.002853235555555556
+      "value": 0.003973126944444445
     }
   ],
   "release_status": "hold",

@@ -9,8 +9,8 @@
     "accuracy": 0.7534834577032292,
     "baseline_n": 3790,
     "baseline_brier": 0.17523364350650164,
-    "model_brier_on_baseline_subset": 0.17520539853553996,
-    "brier_skill": 0.00016118463553282947,
+    "model_brier_on_baseline_subset": 0.17520539853553993,
+    "brier_skill": 0.0001611846355329405,
     "folds": [
       {
         "fold": 0,
@@ -79,7 +79,7 @@
         "n": 3785,
         "brier": 0.16879348063843266,
         "log_loss": 0.5034121490088058,
-        "ece": 0.01491617286648399,
+        "ece": 0.014916172866483985,
         "accuracy": 0.746895640686922,
         "baseline_n": 1298,
         "baseline_brier": 0.17835016380347565,
@@ -111,7 +111,7 @@
         "test_season": 2025,
         "train_n": 3081,
         "test_n": 867,
-        "shrinkage": 0.09163129987855619,
+        "shrinkage": 0.09163129987855685,
         "shrinkage_oos_n": 2343
       },
       {
@@ -119,11 +119,11 @@
         "test_season": 2026,
         "train_n": 3948,
         "test_n": 1298,
-        "shrinkage": 0.3106885979493336,
+        "shrinkage": 0.3106885979493338,
         "shrinkage_oos_n": 3210
       }
     ],
-    "final_residual_shrinkage": 0.4022222248510102,
+    "final_residual_shrinkage": 0.4022222248510103,
     "final_residual_shrinkage_oos_n": 4508,
     "market_anchored_n": 3790
   },
@@ -256,7 +256,7 @@
         "shrinkage_oos_n": 6026
       }
     ],
-    "final_residual_shrinkage": 0.10864583942920254,
+    "final_residual_shrinkage": 0.10864583942920261,
     "final_residual_shrinkage_oos_n": 7399,
     "structural_metrics": {
       "n": 15143,
@@ -274,13 +274,13 @@
   "total_model": {
     "n": 15143,
     "rmse": 16.678987936025976,
-    "mae": 13.24071740583116,
-    "bias": -0.23969516446064015,
+    "mae": 13.240717405831157,
+    "bias": -0.23969516446066036,
     "residual_std": 16.677816193724418,
     "baseline_n": 5847,
     "baseline_rmse": 15.831425132329068,
     "baseline_mae": 12.631092868137506,
-    "model_rmse_on_baseline_subset": 15.80022426205255,
+    "model_rmse_on_baseline_subset": 15.800224262052547,
     "model_mae_on_baseline_subset": 12.618235613066883,
     "folds": [
       {
@@ -291,15 +291,15 @@
         ],
         "test_season": 2023,
         "n": 3730,
-        "rmse": 16.73983734327495,
-        "mae": 13.292493026146278,
-        "bias": -0.3063895219880273,
+        "rmse": 16.739837343274953,
+        "mae": 13.292493026146275,
+        "bias": -0.30638952198804825,
         "residual_std": 16.73927720349435,
         "baseline_n": 1411,
         "baseline_rmse": 15.779587869715042,
         "baseline_mae": 12.617647058823529,
         "model_rmse_on_baseline_subset": 15.74662301164962,
-        "model_mae_on_baseline_subset": 12.614234620492926
+        "model_mae_on_baseline_subset": 12.614234620492924
       },
       {
         "fold": 1,
@@ -311,14 +311,14 @@
         "test_season": 2024,
         "n": 3799,
         "rmse": 16.761496583100282,
-        "mae": 13.251154410495634,
-        "bias": -0.13838718247395432,
+        "mae": 13.25115441049563,
+        "bias": -0.13838718247395598,
         "residual_std": 16.763131694484173,
         "baseline_n": 1553,
         "baseline_rmse": 16.360532248492408,
         "baseline_mae": 12.92369607211848,
         "model_rmse_on_baseline_subset": 16.321466430124953,
-        "model_mae_on_baseline_subset": 12.898954993521514
+        "model_mae_on_baseline_subset": 12.898954993521512
       },
       {
         "fold": 2,
@@ -332,12 +332,12 @@
         "n": 3829,
         "rmse": 16.52466754393891,
         "mae": 13.108474521569507,
-        "bias": -0.4150851230766847,
-        "residual_std": 16.521611007067264,
+        "bias": -0.4150851230766778,
+        "residual_std": 16.521611007067268,
         "baseline_n": 1594,
         "baseline_rmse": 15.34149001472869,
         "baseline_mae": 12.337045169385194,
-        "model_rmse_on_baseline_subset": 15.303384663467936,
+        "model_rmse_on_baseline_subset": 15.303384663467934,
         "model_mae_on_baseline_subset": 12.31188785712569
       },
       {
@@ -351,10 +351,10 @@
         ],
         "test_season": 2026,
         "n": 3785,
-        "rmse": 16.691282279475242,
-        "mae": 13.31299871609329,
-        "bias": -0.09822380870091263,
-        "residual_std": 16.69319859014665,
+        "rmse": 16.69128227947523,
+        "mae": 13.312998716093281,
+        "bias": -0.09822380870097791,
+        "residual_std": 16.693198590146643,
         "baseline_n": 1289,
         "baseline_rmse": 15.836436380153623,
         "baseline_mae": 12.656904577191622,
@@ -370,7 +370,7 @@
         "test_season": 2023,
         "train_n": 2346,
         "test_n": 1411,
-        "shrinkage": 0.19575051806991103,
+        "shrinkage": 0.19575051806991303,
         "shrinkage_oos_n": 1459
       },
       {
@@ -378,7 +378,7 @@
         "test_season": 2024,
         "train_n": 3757,
         "test_n": 1553,
-        "shrinkage": 0.27485816721758627,
+        "shrinkage": 0.27485816721758854,
         "shrinkage_oos_n": 2870
       },
       {
@@ -386,7 +386,7 @@
         "test_season": 2025,
         "train_n": 5310,
         "test_n": 1594,
-        "shrinkage": 0.3326620990095443,
+        "shrinkage": 0.33266209900954713,
         "shrinkage_oos_n": 4423
       },
       {
@@ -394,11 +394,11 @@
         "test_season": 2026,
         "train_n": 6904,
         "test_n": 1289,
-        "shrinkage": 0.36478902660590506,
+        "shrinkage": 0.3647890266059074,
         "shrinkage_oos_n": 6017
       }
     ],
-    "final_residual_shrinkage": 0.3312648507728741,
+    "final_residual_shrinkage": 0.3312648507728775,
     "final_residual_shrinkage_oos_n": 7306
   },
   "total_cover_model": {
@@ -802,7 +802,7 @@
     {
       "name": "win_market_baseline",
       "passed": true,
-      "actual": 0.00016118463553282947,
+      "actual": 0.0001611846355329405,
       "threshold": "> 0 Brier skill",
       "reason": "Win probabilities must improve on the vig-removed moneyline market."
     },
@@ -823,7 +823,7 @@
     {
       "name": "total_market_baseline",
       "passed": true,
-      "actual": 15.80022426205255,
+      "actual": 15.800224262052547,
       "threshold": "< market RMSE 15.831425132329068",
       "reason": "A total model is not releasable when the market predicts totals better."
     },

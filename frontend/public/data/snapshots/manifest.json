@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T11:51:24.128976+00:00",
-  "source_revision": "594fe0cfedec68853f2b0b9993f8174f7e305b3b",
+  "generated_at": "2026-12-16T02:07:00.240209+00:00",
+  "source_revision": "2cd206011a3ceb79992a557bbe83bee767b2d111",
   "pages": {
     "meta": {
       "url": "/data/snapshots/meta.json",
@@ -10,23 +10,23 @@
     },
     "home": {
       "url": "/data/snapshots/home.json",
-      "bytes": 1524,
-      "sha256": "0893d6ef4bd0592ff1a56909691c96003ad23cc8791e4668721d0385a3eb810a"
+      "bytes": 1460,
+      "sha256": "14d11a71fc309d0db9adce622f8e015a8fa9e2c3df4b1f929513c96cd2342460"
     },
     "weekly-predictions": {
       "url": "/data/snapshots/weekly-predictions.json",
-      "bytes": 49509,
-      "sha256": "cf6aff0d473b095c94e78ac855a6f0c18383608d81dbb4e600e50b82e7eba747"
+      "bytes": 49389,
+      "sha256": "cb2353efb713ca696b61cad1b4946c6d308dbb1fe527edd7955e4216b12d0af9"
     },
     "value-bets": {
       "url": "/data/snapshots/value-bets.json",
-      "bytes": 2089,
-      "sha256": "45fe52c1e357f5fb3a089ca94d50e859e28f9cf6fd40b9a71ac6c05c3b179fb8"
+      "bytes": 899,
+      "sha256": "76d76f639bbcdc9a7aeaf76eeed0a3e6d40858cdc82ae9dff2d591db63857b8a"
     },
     "team-explorer": {
       "url": "/data/snapshots/team-explorer.json",
-      "bytes": 44457,
-      "sha256": "db37cead86be080369425cd559ab6a1cedd2b4766c9a624395027542d2cabe44"
+      "bytes": 44459,
+      "sha256": "a8c9af6c74b9d59f26126ec2debb2a14010824cd66d53072510b2ff647c96b28"
     },
     "historical-analysis": {
       "url": "/data/snapshots/historical-analysis.json",
@@ -35,8 +35,8 @@
     },
     "model-performance": {
       "url": "/data/snapshots/model-performance.json",
-      "bytes": 26338,
-      "sha256": "a8aa0625fe7feb9614c4fb467d22ac3fd4bba9492420f15932159478ac32e337"
+      "bytes": 26339,
+      "sha256": "008e2d12cb14475d9cdf146884e8e28994aa42a6f55cc9757aca72d984ca5e69"
     },
     "preseason-outlook": {
       "url": "/data/snapshots/preseason-outlook.json",
@@ -45,13 +45,13 @@
     },
     "data-quality": {
       "url": "/data/snapshots/data-quality.json",
-      "bytes": 2916,
-      "sha256": "6b4e2e366acf3e1f9bc645fc5256af2f339e534ea627e5f23b7a546eb4d7440d"
+      "bytes": 2915,
+      "sha256": "c9f8ef1e192226b1a1c0ed67c04e58cb658edd19fb23b5c3ed48b5e2e18ea216"
     },
     "total-market-signals": {
       "url": "/data/snapshots/total-market-signals.json",
       "bytes": 36280,
-      "sha256": "0d4d0937b1c6106af430a7151d6a586d426ca74e98cd010ec351fc85993a7f15"
+      "sha256": "84a16739be6ac17a52d98ebdc7b0975c2114ceca506b1a0a008f434a8268b10e"
     }
   },
   "weekly_catalog": {
