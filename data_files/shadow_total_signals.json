@@ -1,10 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T07:17:21.661267+00:00",
+    "generated_at": "2026-12-16T22:29:50.585883+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "af941ee8f9bc4e198533fc3842049753",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401932016,
+      "game": "South Alabama @ Fresno State",
+      "kickoff": "2026-12-17T00:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 56.5,
+      "prediction_time": "2026-12-16T22:29:48.717472+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 56.5,
+      "taken_odds": -105.0,
+      "source_snapshot_at": "2026-12-16T22:29:22.647566+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "8a50a856d3de4dfda729f4c959c82691",
+      "over_probability": 0.605866,
+      "selected_probability": 0.605866,
+      "model_probability": 0.605866,
+      "market_probability": 0.4924180048718412,
+      "expected_value": 0.1828804575270263,
+      "probability_edge": 0.105866,
+      "opening_total": 55.5,
+      "line_move": 1.0,
+      "book_count": 3,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
