@@ -1,10 +1,67 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T03:50:38.199109+00:00",
+    "generated_at": "2026-12-18T17:10:08.036835+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "668f192da5e9482bb57cc3a4de79f5dc",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401874406,
+      "game": "Cincinnati @ Alabama",
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 54.5,
+      "prediction_time": "2026-12-18T17:10:05.750633+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 54.5,
+      "taken_odds": -120.0,
+      "source_snapshot_at": "2026-12-18T17:09:28.531712+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "8523fc7f200c4eb3baf7f7edc83cdac5",
+      "over_probability": 0.582121,
+      "selected_probability": 0.582121,
+      "model_probability": 0.582121,
+      "market_probability": 0.5217391304347826,
+      "expected_value": 0.06722176061328367,
+      "probability_edge": 0.082121,
+      "opening_total": 54.5,
+      "line_move": 0.0,
+      "book_count": 3,
+      "status": "shadow_not_a_bet"
+    },
+    {
+      "game_id": 401874295,
+      "game": "Indiana @ BYU",
+      "kickoff": "2026-12-19T01:00:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 44.5,
+      "prediction_time": "2026-12-18T17:10:05.750633+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 44.5,
+      "taken_odds": -115.0,
+      "source_snapshot_at": "2026-12-18T17:09:28.531712+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "8523fc7f200c4eb3baf7f7edc83cdac5",
+      "over_probability": 0.650599,
+      "selected_probability": 0.650599,
+      "model_probability": 0.650599,
+      "market_probability": 0.5108342361863489,
+      "expected_value": 0.21633695117836405,
+      "probability_edge": 0.150599,
+      "opening_total": 44.0,
+      "line_move": 0.5,
+      "book_count": 3,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
