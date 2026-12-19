@@ -1,41 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T23:16:08.684801+00:00",
+    "generated_at": "2026-12-19T03:46:09.315780+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "2d20210eb9ea4a619dab19fcc3774157",
-    "model_version": "2.3.0",
-    "strategy_version": "total-over-v2.3-priced",
-    "strategy_release_status": "hold"
+    "note": "No priced games are within the closing-time window"
   },
-  "signals": [
-    {
-      "game_id": 401874295,
-      "game": "Indiana @ BYU",
-      "kickoff": "2026-12-19T01:00:00+00:00",
-      "side": "over",
-      "market": "total",
-      "strategy_version": "total-over-v2.3-priced",
-      "market_total": 43.5,
-      "prediction_time": "2026-12-18T23:16:06.369160+00:00",
-      "sportsbook": "FanDuel",
-      "taken_line": 43.5,
-      "taken_odds": -110.0,
-      "source_snapshot_at": "2026-12-18T23:15:28.958233+00:00",
-      "odds_source": "therundown",
-      "ingestion_run_id": "ebdf8b0132ce4d06a2d3dd347c46d21c",
-      "over_probability": 0.646265,
-      "selected_probability": 0.646265,
-      "model_probability": 0.646265,
-      "market_probability": 0.5,
-      "expected_value": 0.23377789215846667,
-      "probability_edge": 0.146265,
-      "opening_total": 44.0,
-      "line_move": -0.5,
-      "book_count": 3,
-      "status": "shadow_not_a_bet"
-    }
-  ]
+  "signals": []
 }
