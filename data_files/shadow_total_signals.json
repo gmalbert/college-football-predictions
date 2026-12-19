@@ -1,10 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T03:46:09.315780+00:00",
+    "generated_at": "2026-12-19T16:18:41.167692+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "00353cc4e97d404a9e89d723d492b531",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401874297,
+      "game": "Boise State @ Texas",
+      "kickoff": "2026-12-19T20:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 51.5,
+      "prediction_time": "2026-12-19T16:18:39.206838+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 51.5,
+      "taken_odds": -108.0,
+      "source_snapshot_at": "2026-12-19T16:18:15.461615+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "584e9181a8e242d8ad8bce5bae381cf5",
+      "over_probability": 0.605487,
+      "selected_probability": 0.605487,
+      "model_probability": 0.605487,
+      "market_probability": 0.4956702459300312,
+      "expected_value": 0.16612399827160307,
+      "probability_edge": 0.105487,
+      "opening_total": 51.5,
+      "line_move": 0.0,
+      "book_count": 3,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
