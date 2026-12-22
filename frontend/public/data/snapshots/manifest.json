@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:39:59.669018+00:00",
-  "source_revision": "caa9bdfae8d5381c489b1a897a3c387c826855cd",
+  "generated_at": "2026-12-22T20:41:34.667729+00:00",
+  "source_revision": "2711ecf39f25a0db2a5c50509f1237d2e5f48abe",
   "pages": {
     "meta": {
       "url": "/data/snapshots/meta.json",
@@ -10,8 +10,8 @@
     },
     "home": {
       "url": "/data/snapshots/home.json",
-      "bytes": 1471,
-      "sha256": "c5f54d03c0832a4031d7f06b4619d01044adba2d2f9ed6e0b088167f1fe85bf0"
+      "bytes": 1474,
+      "sha256": "94712d5b2aedd34e13c2d54b3bf64df0fd8ffa35dd3cea0fce4c7f9e12f87987"
     },
     "weekly-predictions": {
       "url": "/data/snapshots/weekly-predictions.json",
@@ -46,12 +46,12 @@
     "data-quality": {
       "url": "/data/snapshots/data-quality.json",
       "bytes": 2916,
-      "sha256": "49815e26e4c1a04e9b247e1cb0dc55eab9e8e5d6d9b6dfdff3bc4fc696a24355"
+      "sha256": "84c88b7f02f2558958d9e1b7aa9ce490b76cf22ad01fbd7ca2cfa57415d2c09d"
     },
     "total-market-signals": {
       "url": "/data/snapshots/total-market-signals.json",
-      "bytes": 36280,
-      "sha256": "7a0cdd95cc15b9856065168e170a494e64e6d38930f60c4650afdb6159db27b0"
+      "bytes": 37292,
+      "sha256": "5b2bebd2ffba3e4afde6222d4b18dece3cb56c017e046c8795c193baf5b2bfb3"
     }
   },
   "weekly_catalog": {

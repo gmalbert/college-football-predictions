@@ -1,14 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T13:26:16.810179+00:00",
+    "generated_at": "2026-12-22T20:40:40.195958+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
     "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "fdf81ab0418c4ff5badc4fec8d3d8bd9",
+    "release_id": "53a961ec3dcf47978ffd966b9bddc017",
     "model_version": "2.3.0",
     "strategy_version": "total-over-v2.3-priced",
     "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401874411,
+      "game": "Arizona State @ Washington",
+      "kickoff": "2026-12-23T01:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 47.5,
+      "prediction_time": "2026-12-22T20:40:38.480727+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 47.5,
+      "taken_odds": -105.0,
+      "source_snapshot_at": "2026-12-22T20:40:14.942775+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "eae54b784a854f59b4bc3f5d511df485",
+      "over_probability": 0.601589,
+      "selected_probability": 0.601589,
+      "model_probability": 0.601589,
+      "market_probability": 0.4924180048718412,
+      "expected_value": 0.17453174372220281,
+      "probability_edge": 0.101589,
+      "opening_total": 50.0,
+      "line_move": -2.5,
+      "book_count": 2,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
