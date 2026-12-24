@@ -1,41 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T20:25:45.418759+00:00",
+    "generated_at": "2026-12-24T18:07:02.175530+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
     "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "23a24807c3ce4c849e95c1721fe5b3fa",
+    "release_id": "3b90af890b644f219fa2c99049f6ef34",
     "model_version": "2.3.0",
     "strategy_version": "total-over-v2.3-priced",
     "strategy_release_status": "hold"
   },
-  "signals": [
-    {
-      "game_id": 401874414,
-      "game": "Liberty @ New Mexico",
-      "kickoff": "2026-12-24T02:00:00+00:00",
-      "side": "over",
-      "market": "total",
-      "strategy_version": "total-over-v2.3-priced",
-      "market_total": 45.5,
-      "prediction_time": "2026-12-23T20:25:43.643022+00:00",
-      "sportsbook": "FanDuel",
-      "taken_line": 45.5,
-      "taken_odds": -105.0,
-      "source_snapshot_at": "2026-12-23T20:25:17.473971+00:00",
-      "odds_source": "therundown",
-      "ingestion_run_id": "0814bf58b53b49dcad87666d6daa74e2",
-      "over_probability": 0.585626,
-      "selected_probability": 0.585626,
-      "model_probability": 0.585626,
-      "market_probability": 0.4924180048718412,
-      "expected_value": 0.1433658174590584,
-      "probability_edge": 0.085626,
-      "opening_total": 44.0,
-      "line_move": 1.5,
-      "book_count": 2,
-      "status": "shadow_not_a_bet"
-    }
-  ]
+  "signals": []
 }
