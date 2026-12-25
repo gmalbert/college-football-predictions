@@ -1,41 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T23:52:28.717283+00:00",
+    "generated_at": "2026-12-25T04:31:42.503748+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "ebd5b1dd436944f483915eb738a76ea7",
-    "model_version": "2.3.0",
-    "strategy_version": "total-over-v2.3-priced",
-    "strategy_release_status": "hold"
+    "note": "No priced games are within the closing-time window"
   },
-  "signals": [
-    {
-      "game_id": 401874416,
-      "game": "San Diego State @ UNLV",
-      "kickoff": "2026-12-25T00:00:00+00:00",
-      "side": "over",
-      "market": "total",
-      "strategy_version": "total-over-v2.3-priced",
-      "market_total": 50.5,
-      "prediction_time": "2026-12-24T23:52:26.922009+00:00",
-      "sportsbook": "DraftKings",
-      "taken_line": 50.5,
-      "taken_odds": -112.0,
-      "source_snapshot_at": "2026-12-24T23:52:03.670730+00:00",
-      "odds_source": "therundown",
-      "ingestion_run_id": "129b63194c8142a7a8f17b3a36d2f599",
-      "over_probability": 0.601399,
-      "selected_probability": 0.601399,
-      "model_probability": 0.601399,
-      "market_probability": 0.5086685190745266,
-      "expected_value": 0.1383617573622109,
-      "probability_edge": 0.101399,
-      "opening_total": 51.5,
-      "line_move": -1.0,
-      "book_count": 2,
-      "status": "shadow_not_a_bet"
-    }
-  ]
+  "signals": []
 }
