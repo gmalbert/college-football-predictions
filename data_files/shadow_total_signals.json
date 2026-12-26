@@ -1,10 +1,67 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T04:29:37.352426+00:00",
+    "generated_at": "2026-12-26T17:10:58.230962+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "No priced games are within the closing-time window"
+    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
+    "release_id": "66925e6d8eaf48beb2ce0f034687881b",
+    "model_version": "2.3.0",
+    "strategy_version": "total-over-v2.3-priced",
+    "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401874419,
+      "game": "Illinois @ North Carolina",
+      "kickoff": "2026-12-26T20:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 46.5,
+      "prediction_time": "2026-12-26T17:10:56.363870+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 46.5,
+      "taken_odds": -108.0,
+      "source_snapshot_at": "2026-12-26T17:10:29.996373+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "6356e7a7499f4542987214ef825aa58b",
+      "over_probability": 0.619783,
+      "selected_probability": 0.619783,
+      "model_probability": 0.619783,
+      "market_probability": 0.4956702459300312,
+      "expected_value": 0.19365665599069815,
+      "probability_edge": 0.119783,
+      "opening_total": 47.5,
+      "line_move": -1.0,
+      "book_count": 2,
+      "status": "shadow_not_a_bet"
+    },
+    {
+      "game_id": 401874422,
+      "game": "Minnesota @ UCF",
+      "kickoff": "2026-12-27T00:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 41.5,
+      "prediction_time": "2026-12-26T17:10:56.363870+00:00",
+      "sportsbook": "FanDuel",
+      "taken_line": 41.5,
+      "taken_odds": -110.0,
+      "source_snapshot_at": "2026-12-26T17:10:29.996373+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "6356e7a7499f4542987214ef825aa58b",
+      "over_probability": 0.653816,
+      "selected_probability": 0.653816,
+      "model_probability": 0.653816,
+      "market_probability": 0.5021648770349845,
+      "expected_value": 0.24819410761398575,
+      "probability_edge": 0.153816,
+      "opening_total": 41.5,
+      "line_move": 0.0,
+      "book_count": 2,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
