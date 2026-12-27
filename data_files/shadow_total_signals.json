@@ -1,41 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T23:15:52.350366+00:00",
+    "generated_at": "2026-12-27T04:09:14.952356+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
-    "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "183063bde00445569f92823b661facdd",
-    "model_version": "2.3.0",
-    "strategy_version": "total-over-v2.3-priced",
-    "strategy_release_status": "hold"
+    "note": "No priced games are within the closing-time window"
   },
-  "signals": [
-    {
-      "game_id": 401874422,
-      "game": "Minnesota @ UCF",
-      "kickoff": "2026-12-27T00:30:00+00:00",
-      "side": "over",
-      "market": "total",
-      "strategy_version": "total-over-v2.3-priced",
-      "market_total": 41.5,
-      "prediction_time": "2026-12-26T23:15:50.916297+00:00",
-      "sportsbook": "FanDuel",
-      "taken_line": 41.5,
-      "taken_odds": -112.0,
-      "source_snapshot_at": "2026-12-26T23:15:31.293778+00:00",
-      "odds_source": "therundown",
-      "ingestion_run_id": "fc55b75ff951495f8b878a9e1b1b3cf1",
-      "over_probability": 0.655185,
-      "selected_probability": 0.655185,
-      "model_probability": 0.655185,
-      "market_probability": 0.5043297540699689,
-      "expected_value": 0.2401714281348699,
-      "probability_edge": 0.155185,
-      "opening_total": 41.5,
-      "line_move": 0.0,
-      "book_count": 2,
-      "status": "shadow_not_a_bet"
-    }
-  ]
+  "signals": []
 }
