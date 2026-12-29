@@ -256,7 +256,7 @@
         "shrinkage_oos_n": 6026
       }
     ],
-    "final_residual_shrinkage": 0.10864583942920253,
+    "final_residual_shrinkage": 0.10864583942920249,
     "final_residual_shrinkage_oos_n": 7399,
     "structural_metrics": {
       "n": 15143,

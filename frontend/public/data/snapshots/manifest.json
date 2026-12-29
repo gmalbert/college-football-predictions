@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:03:44.750252+00:00",
-  "source_revision": "d62ce7398b71e1bb8436c6932190506b2520416f",
+  "generated_at": "2026-12-29T14:43:49.039704+00:00",
+  "source_revision": "cebcda9ff31c85a471fb9443533cb60f16ff9c57",
   "pages": {
     "meta": {
       "url": "/data/snapshots/meta.json",
@@ -10,8 +10,8 @@
     },
     "home": {
       "url": "/data/snapshots/home.json",
-      "bytes": 1490,
-      "sha256": "0283ee0285ed474165b4d2c61a55bf660f8d74ed3bc3596cd0cb2c59d67d4b75"
+      "bytes": 1470,
+      "sha256": "03501fc1db31ae0261ce65024a837418158116a7cc0e0c19d0635ad131b27e75"
     },
     "weekly-predictions": {
       "url": "/data/snapshots/weekly-predictions.json",
@@ -25,33 +25,33 @@
     },
     "team-explorer": {
       "url": "/data/snapshots/team-explorer.json",
-      "bytes": 44459,
-      "sha256": "a8c9af6c74b9d59f26126ec2debb2a14010824cd66d53072510b2ff647c96b28"
+      "bytes": 45077,
+      "sha256": "09b34bfdd787a78cf9c63ccaba87fd9519e41353a16c355b51174358c07b5cd5"
     },
     "historical-analysis": {
       "url": "/data/snapshots/historical-analysis.json",
-      "bytes": 48261,
-      "sha256": "eab63b487faa41d307843bd9ec5155e608e65602632c9eb9bc4efa5900befbd5"
+      "bytes": 48879,
+      "sha256": "b07ebce6fa6cdc52b68a103ebf50fcf2f577be4555ac1ea8127fb7095b9bd463"
     },
     "model-performance": {
       "url": "/data/snapshots/model-performance.json",
-      "bytes": 26341,
-      "sha256": "2ddfbfc5fd95f22afbc87c25fde0efbcd20063bc462abe8acf52f6079080db97"
+      "bytes": 26753,
+      "sha256": "22235daba265209d66f4aaaadbdf12bee97b3b6ba2b0c195c42761bc2a83804d"
     },
     "preseason-outlook": {
       "url": "/data/snapshots/preseason-outlook.json",
-      "bytes": 67224,
-      "sha256": "c261b70e5b56282c43af9d6f2f6a42284e251b930262d0ff946f5103b7c598bd"
+      "bytes": 67842,
+      "sha256": "7abcf4a6a8d003150e59fda7b825fb43ee77cab01037ccbc3adede706344f248"
     },
     "data-quality": {
       "url": "/data/snapshots/data-quality.json",
-      "bytes": 2905,
-      "sha256": "9eb79c5e8c3c49af62ba3c5fab5acaa5f172495b0db021216c9657fec774131a"
+      "bytes": 2916,
+      "sha256": "d3a2e66234ffb42b294009b017ddd0dc696a6c5aec3f725751a289d3bbb6a317"
     },
     "total-market-signals": {
       "url": "/data/snapshots/total-market-signals.json",
-      "bytes": 36247,
-      "sha256": "feb34eb17c30d3b99ed15bbb8d69e1f7f87ca89efb7dcd60e8b9b63f1d64f16a"
+      "bytes": 36280,
+      "sha256": "7a0cdd95cc15b9856065168e170a494e64e6d38930f60c4650afdb6159db27b0"
     }
   },
   "weekly_catalog": {
