@@ -1,14 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T19:17:15.167644+00:00",
+    "generated_at": "2026-12-31T21:11:27.736292+00:00",
     "deployment_status": "shadow_not_actionable",
     "prediction_contract": "final eligible pre-kickoff snapshot",
     "maximum_hours_to_kickoff": 12,
     "note": "Prospective research only. Both retrospective and closing-price criteria must pass.",
-    "release_id": "aa7334b939d9492dbcc7601429440aeb",
+    "release_id": "c372c5da33264aaeaa70313d2cc94b81",
     "model_version": "2.3.0",
     "strategy_version": "total-over-v2.3-priced",
     "strategy_release_status": "hold"
   },
-  "signals": []
+  "signals": [
+    {
+      "game_id": 401874431,
+      "game": "Baylor @ Missouri",
+      "kickoff": "2027-01-01T00:30:00+00:00",
+      "side": "over",
+      "market": "total",
+      "strategy_version": "total-over-v2.3-priced",
+      "market_total": 46.5,
+      "prediction_time": "2026-12-31T21:11:25.879699+00:00",
+      "sportsbook": "DraftKings",
+      "taken_line": 46.5,
+      "taken_odds": -108.0,
+      "source_snapshot_at": "2026-12-31T21:10:59.359472+00:00",
+      "odds_source": "therundown",
+      "ingestion_run_id": "a2ed44ee1e7c4c15953119aa35e6b75c",
+      "over_probability": 0.631904,
+      "selected_probability": 0.631904,
+      "model_probability": 0.631904,
+      "market_probability": 0.4956702459300312,
+      "expected_value": 0.2169998383258236,
+      "probability_edge": 0.131904,
+      "opening_total": 42.5,
+      "line_move": 4.0,
+      "book_count": 2,
+      "status": "shadow_not_a_bet"
+    }
+  ]
 }
